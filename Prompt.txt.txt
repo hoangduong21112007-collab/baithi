@@ -1,0 +1,27 @@
+Generate an Excel workbook named LotusBay_Bookings.xlsx for hotel
+booking analysis in 2024–2025. Create three sheets:
+
+Hotels (4 rows): HotelID H1–H4, HotelName Lotus Bay + city, City Hạ
+Long, Đà Nẵng, Nha Trang, Phú Quốc, Stars 4 or 5, TotalRooms 80–250.
+
+RoomTypes (4 rows): RoomTypeID RT1–RT4, RoomType Standard, Deluxe,
+Suite, Family, BaseRate 1,200,000–6,000,000 VND per night.
+
+Bookings (at least 500 rows): BookingID BK00001 onward, BookingDate
+0–180 days before CheckInDate, CheckInDate between 01/01/2024 and
+31/12/2025, CheckOutDate 1–7 nights after check-in, valid HotelID and
+RoomTypeID foreign keys, Channel Direct/OTA/Travel Agent/Corporate,
+GuestCountry Vietnam/Korea/China/Japan/Australia/USA/France, Guests 1–4,
+RatePerNight BaseRate times 0.8–1.5, BookingStatus approximately 75%
+Checked-out, 20% Cancelled, 5% No-show, ReviewScore 1–10 and blank if
+not Checked-out.
+
+Business patterns: OTA bookings and bookings made more than 90 days
+before check-in are cancelled much more often. June–August is peak
+season.
+
+Intentionally include data quality issues: inconsistent country names
+such as VN, Viet Nam, vietnam, S. Korea; about 5 rows with CheckOutDate
+earlier than or equal to CheckInDate; about 2% blank or zero
+RatePerNight; a few Guests = 0; about 10 duplicate Bookings rows. Use
+proper date and numeric types. Save as LotusBay_Bookings.xlsx.
